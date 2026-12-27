@@ -1,0 +1,29 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# 构建/产物
+/build/
+/dist/
+/out/
+
+# 本地配置与日志
+config.local.toml
+*.log
+logs/
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# 密钥/证书
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
